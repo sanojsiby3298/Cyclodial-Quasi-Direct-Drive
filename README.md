@@ -7,10 +7,7 @@
   reduction nested inside an 8110 frameless motor.
 </p>
 
-<!-- Hero image: a GIF of the actuator running closed-loop position control. -->
-<p align="center">
-  <img src="media/actuator-demo.gif" alt="QDD cycloidal actuator running closed-loop position control" width="620">
-</p>
+
 
 ---
 
