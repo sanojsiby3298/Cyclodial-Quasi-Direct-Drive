@@ -127,8 +127,8 @@ gearbox, where part strength is the limiting factor.
     <td><img src="https://github.com/user-attachments/assets/ed8c1dd6-e501-4d9f-bda8-5c244e1a9077" alt="Output carrier and eccentric" width="320"></td>
   </tr>
   <tr>
-    <td align="center"><em>Disc lobes meshing against the ring pins</em></td>
-    <td align="center"><em>Output carrier riding on the eccentric</em></td>
+    <td align="center"><em>Disc lobes attached to the motor frame and rotor</em></td>
+    <td align="center"><em> Cycloidal gears riding on the eccentric shaft</em></td>
   </tr>
 </table>
 
@@ -167,8 +167,8 @@ gearbox, where part strength is the limiting factor.
 - Drove the motor with an **ODrive S1** running FOC.
 - Set up **absolute position sensing** with an on-axis, diametrically magnetized magnet on the
   rotor, so the joint knows its angle at power-on with no homing move.
-- Wrote **Python** to stream velocity, position, and current over USB for logging and for
-  tuning the PID gains until the joint held closed-loop position cleanly.
+- Wrote **Python** code to stream velocity, position, and current over USB for logging and for
+  tuning the PID gains during testing.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/a80acc29-436b-4bd5-b20f-e4a90f0ee4c4" alt="Actuator with ODrive S1 mounted on the rear" width="380">
