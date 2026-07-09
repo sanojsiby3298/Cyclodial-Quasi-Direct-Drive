@@ -1,4 +1,4 @@
-# Cycloidal Quasi-Direct-Drive Actuator
+# Cycloidal Quasi-Direct-Drive Actuator - In Progress Project
 
 <h1 align="center">Quasi-Direct-Drive Actuator — 8:1 Cycloidal Gearbox</h1>
 
