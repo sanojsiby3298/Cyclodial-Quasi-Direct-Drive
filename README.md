@@ -185,16 +185,7 @@ rigidity under the motor's radial pull.
 
 ---
 
-## Limitations and next steps
 
-- **No measured torque yet.** The QDD claims (backdrivability, torque transparency) need bench
-  numbers behind them. Measuring peak, continuous, and backdrive torque plus backlash is the
-  immediate next step.
-- **Printed-part stiffness.** PLA and PETG flex under the motor's radial magnetic pull, which
-  can walk the air gap. A machined disc and shaft set is the planned comparison to quantify how
-  much stiffness the printed version gives up.
-- **Leg integration.** The end goal is dropping this actuator into a quadruped joint and
-  validating it under real locomotion loads.
 
 ---
 
