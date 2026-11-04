@@ -33,7 +33,7 @@ the axial stack short and the part count low.
 | **Feedback** | On-axis magnetic encoder, AndyMark 4mm diametrically magnetized magnet, absolute |
 | **Control mode** | Closed-loop position |
 | **Materials** | PLA, PETG (FDM) |
-| **Peak torque** | 11.13 |
+| **Peak torque** | 11.13Nm |
 
 <!-- Backdrive torque and backlash are the numbers that actually sell a QDD design. Measure and fill these before sharing widely. -->
 
